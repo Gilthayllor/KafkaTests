@@ -1,5 +1,7 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/KafkaTests.Contracts/KafkaTests.Contracts.csproj" />
     <Project Path="src/KafkaTests.OrderApi/KafkaTests.OrderApi.csproj" />
+    <Project Path="src/KafkaTests.OrderConsumers/KafkaTests.OrderConsumers.csproj" />
   </Folder>
 </Solution>
